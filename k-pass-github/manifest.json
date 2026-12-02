@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "K-pass",
+  "version": "1.0.0",
+  "description": "APA 7 and MLA 9 citations in one click — with Chinese source support, a teaching mode and Word export.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "K-pass",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": ["activeTab", "scripting", "storage", "clipboardWrite"],
+  "host_permissions": ["https://api.crossref.org/*", "https://openlibrary.org/*"]
+}
