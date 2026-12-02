@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>K-pass</title>
+  <link rel="icon" href="../../icons/icon32.png">
+  <link rel="stylesheet" href="../ui/common.css">
+  <link rel="stylesheet" href="manager.css">
+</head>
+<body class="kp-manager">
+  <aside class="kp-side">
+    <div class="kp-brand"><img src="../../icons/icon32.png" alt="" width="26" height="26"><span>K-pass</span></div>
+    <h2 class="kp-side__title" data-i18n="ui.projects"></h2>
+    <nav class="kp-projects" data-projects></nav>
+    <button type="button" class="kp-ghost kp-side__new" data-action="new-project" data-i18n="ui.newProject"></button>
+    <div class="kp-side__foot">
+      <div class="kp-seg" role="group" aria-label="Language">
+        <button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button>
+      </div>
+      <label class="kp-check"><input type="checkbox" data-field="teach"><span data-i18n="ui.teach"></span></label>
+    </div>
+  </aside>
+
+  <main class="kp-desk">
+    <header class="kp-desk__head">
+      <div class="kp-desk__name">
+        <input type="text" class="kp-title-input" data-field="project-name" data-i18n-title="ui.rename" autocomplete="off">
+        <span class="kp-count" data-count></span>
+      </div>
+      <div class="kp-toolbar">
+        <div class="kp-seg" role="group" data-i18n-title="ui.style">
+          <button type="button" data-style="apa7">APA 7</button><button type="button" data-style="mla9">MLA 9</button>
+        </div>
+        <button type="button" class="kp-secondary" data-action="new-source" data-i18n="ui.newSource"></button>
+        <button type="button" class="kp-secondary" data-action="copy-all" data-i18n="ui.copyAll"></button>
+        <button type="button" class="kp-primary" data-action="export" data-i18n="ui.exportWord"></button>
+        <button type="button" class="kp-ghost kp-danger" data-action="delete-project" data-i18n="ui.delete"></button>
+      </div>
+      <p class="kp-status" data-status role="status" aria-live="polite"></p>
+    </header>
+
+    <article class="kp-sheet" aria-labelledby="kp-heading">
+      <h1 class="kp-sheet__heading" id="kp-heading" data-heading></h1>
+      <div class="kp-entries" data-entries></div>
+      <p class="kp-empty" data-empty hidden></p>
+    </article>
+  </main>
+
+  <aside class="kp-drawer" data-drawer hidden role="dialog" aria-modal="true" aria-labelledby="kp-drawer-title">
+    <header class="kp-drawer__head">
+      <h2 id="kp-drawer-title" data-drawer-title></h2>
+      <button type="button" class="kp-icon" data-action="drawer-close" data-i18n-title="ui.close">×</button>
+    </header>
+    <div class="kp-drawer__body" data-drawer-form></div>
+    <footer class="kp-drawer__foot">
+      <button type="button" class="kp-ghost" data-action="drawer-cancel" data-i18n="ui.cancel"></button>
+      <button type="button" class="kp-primary" data-action="drawer-save" data-i18n="ui.update"></button>
+    </footer>
+  </aside>
+
+  <script type="module" src="manager.js"></script>
+</body>
+</html>

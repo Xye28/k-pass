@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>K-pass</title>
+  <link rel="stylesheet" href="../ui/common.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="kp-popup">
+  <header class="kp-top">
+    <div class="kp-top__row">
+      <div class="kp-brand"><img src="../../icons/icon32.png" alt="" width="22" height="22"><span>K-pass</span></div>
+      <div class="kp-seg" role="group" aria-label="Language">
+        <button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button>
+      </div>
+    </div>
+    <div class="kp-top__row">
+      <select data-field="project" data-i18n-title="ui.project"></select>
+      <div class="kp-seg" role="group" data-i18n-title="ui.style">
+        <button type="button" data-style="apa7">APA 7</button><button type="button" data-style="mla9">MLA 9</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="kp-main">
+    <button type="button" class="kp-primary kp-cite" data-action="cite-page" data-i18n="ui.citePage"></button>
+    <div class="kp-lookup">
+      <input type="text" data-field="lookup" data-i18n-placeholder="ui.lookupPlaceholder" autocomplete="off" spellcheck="false">
+      <button type="button" class="kp-secondary" data-action="lookup" data-i18n="ui.lookup"></button>
+    </div>
+    <p class="kp-status" data-status role="status" aria-live="polite"></p>
+    <div data-preview-slot></div>
+    <div class="kp-manual">
+      <span data-i18n="ui.orManual"></span>
+      <button type="button" class="kp-ghost" data-action="clear" data-i18n="ui.clear"></button>
+    </div>
+    <div data-form></div>
+  </main>
+
+  <footer class="kp-bottom">
+    <label class="kp-check"><input type="checkbox" data-field="teach"><span data-i18n="ui.teach"></span></label>
+    <button type="button" class="kp-link" data-action="open-manager" data-i18n="ui.openManager"></button>
+    <button type="button" class="kp-primary" data-action="save" data-i18n="ui.save"></button>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
